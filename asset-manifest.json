@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.03baced4.css",
-    "main.js": "/static/js/main.abc54405.js",
+    "main.css": "/static/css/main.1ec2fd08.css",
+    "main.js": "/static/js/main.d766594e.js",
     "static/media/ΓΟ.pdf": "/static/media/ΓΟ.f71b98b54c08ba3ab37a.pdf",
     "static/media/Pirin4.pdf": "/static/media/Pirin4.883fe43797206257cd92.pdf",
     "static/media/Πόλωση.pdf": "/static/media/Πόλωση.d3a15fb148bc6a6778d9.pdf",
@@ -15,6 +15,7 @@
     "static/media/astropic.png": "/static/media/astropic.c007dc7880a0f204e249.png",
     "static/media/malware5thExercise.pdf": "/static/media/malware5thExercise.8052461695685efd51cd.pdf",
     "static/media/Lab2Exercise_InGreek.pdf": "/static/media/Lab2Exercise_InGreek.76512e6e79a2d226e100.pdf",
+    "static/media/photo.jpg": "/static/media/photo.a1aab3e674bcbe8cb658.jpg",
     "static/media/Τετράπολα - Κυκλώματα Διαφόρισης .pdf": "/static/media/Τετράπολα - Κυκλώματα Διαφόρισης .84948d01b1fa9bd22414.pdf",
     "static/media/Περίθλαση.pdf": "/static/media/Περίθλαση.b4bfde620d7be7f01a65.pdf",
     "static/media/FirewallsExercise.pdf": "/static/media/FirewallsExercise.bc94be3cb1942c04c92f.pdf",
@@ -56,6 +57,7 @@
     "static/media/Conn-LM35.png": "/static/media/Conn-LM35.0020f4eb7ee88d05d4fd.png",
     "static/media/logo.png": "/static/media/logo.d20766512111f884160d.png",
     "static/media/MysqlExReact.jpg": "/static/media/MysqlExReact.c209a9921bb2f848f4d6.jpg",
+    "static/media/galaxy-banner.jpg": "/static/media/galaxy-banner.3f973602cefe75eda48f.jpg",
     "static/media/Compo-LM35.png": "/static/media/Compo-LM35.35416c7939aa58f2b1b9.png",
     "static/media/LunarLander.png": "/static/media/LunarLander.c11ea431599bd72e6622.png",
     "static/media/VerificationEmail.png": "/static/media/VerificationEmail.ced77e38fa2749f6120b.png",
@@ -64,18 +66,18 @@
     "static/media/folder.png": "/static/media/folder.c71c2c482ab2e7e64a1e.png",
     "static/media/github.png": "/static/media/github.f11021803f68852df283.png",
     "static/media/NasaPlanetXSpherex.md": "/static/media/NasaPlanetXSpherex.13c8f589c7ed85ef511e.md",
+    "static/media/LM35.md": "/static/media/LM35.0fee265ba9ffd98a90c2.md",
     "index.html": "/index.html",
     "static/media/MysqlExReact.md": "/static/media/MysqlExReact.5701c139fdbfb892c0ba.md",
     "static/media/RocketGame.md": "/static/media/RocketGame.e71bc57cf268caf44c76.md",
     "static/media/CompMat.md": "/static/media/CompMat.823408b93a2b00c58f32.md",
     "static/media/llamachat.md": "/static/media/llamachat.1a92a7c62069f655f65c.md",
-    "static/media/LM35.md": "/static/media/LM35.27cc09c9481b5575e2d6.md",
     "static/media/LunarLander.md": "/static/media/LunarLander.2ba70c56d816ed7f33ca.md",
-    "main.03baced4.css.map": "/static/css/main.03baced4.css.map",
-    "main.abc54405.js.map": "/static/js/main.abc54405.js.map"
+    "main.1ec2fd08.css.map": "/static/css/main.1ec2fd08.css.map",
+    "main.d766594e.js.map": "/static/js/main.d766594e.js.map"
   },
   "entrypoints": [
-    "static/css/main.03baced4.css",
-    "static/js/main.abc54405.js"
+    "static/css/main.1ec2fd08.css",
+    "static/js/main.d766594e.js"
   ]
 }
