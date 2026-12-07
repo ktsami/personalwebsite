@@ -1,5 +1,5 @@
 import './about.css';
-import meImg from '../../Assets/me.png';
+import meImg from '../../Assets/photo.jpg';
 import { Link } from 'react-router-dom';
 
 const About = () => {
@@ -33,7 +33,7 @@ const About = () => {
                 Contact me
               </Link>
               <a
-                href="https://github.com/Klajdis32"
+                href="https://github.com/ktsami"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="profileSecondaryAction"
@@ -77,7 +77,7 @@ const About = () => {
                 <div>
                   <h3>MSc in Computational Physics</h3>
                   <p className="institution">Aristotle University of Thessaloniki</p>
-                  <p className="timelineDate">Postgraduate studies · Current</p>
+                  <p className="timelineDate">2026 – Present</p>
                   <p className="timelineDescription">
                     Numerical modelling, scientific programming, simulation, and computational methods in physics.
                   </p>
@@ -89,6 +89,7 @@ const About = () => {
                 <div>
                   <h3>BSc in Physics</h3>
                   <p className="institution">Aristotle University of Thessaloniki</p>
+                  <p className="timelineDate">2022 – 2026</p>
                   <p className="timelineDescription">
                     Academic foundation in physics, mathematics, electronics, and laboratory experimentation.
                   </p>

@@ -2,7 +2,7 @@
   color: var(--text);
   width: min(1100px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 34px 0 80px;
+  padding: 34px 0 18px;
 }
 
 .profileCard,
@@ -22,7 +22,9 @@
   height: 220px;
   overflow: hidden;
   background:
-    linear-gradient(135deg, color-mix(in srgb, var(--link) 75%, #18243b), #111827 72%);
+    linear-gradient(105deg, rgba(20, 49, 102, 0.75), rgba(7, 11, 24, 0.25)),
+    url('../../Assets/galaxy-banner.jpg') center / cover no-repeat,
+    #070b18;
 }
 
 .profileCover::before {
@@ -398,11 +400,12 @@
 @media (max-width: 640px) {
   .about {
     width: min(100% - 24px, 1100px);
-    padding: 22px 0 56px;
+    padding: 22px 0 14px;
   }
 
   .profileCover {
     height: 145px;
+    background-position: center, 60% center;
   }
 
   .profileContent {

@@ -2,7 +2,7 @@
   color: var(--text);
   width: min(1100px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 54px 0 80px;
+  padding: 54px 0 18px;
 }
 
 .uniIntro {
@@ -260,7 +260,7 @@
 @media (max-width: 700px) {
   .Uni {
     width: min(100% - 24px, 1100px);
-    padding: 28px 0 56px;
+    padding: 28px 0 14px;
   }
 
   .uniIntro {

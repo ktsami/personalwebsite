@@ -24,12 +24,12 @@ From left to right:
 
 1. [zisisdiamantop](https://github.com/zisisdiamantop)
 2. [Asterios-d](https://github.com/Asterios-d)
-3. [Klajdi (me)](https://github.com/Klajdis32)
+3. [Klajdi (me)](https://github.com/ktsami)
 4. [FotisVard](https://github.com/FotisVard)
 
 ## Explore the project
 
 - [Open the live demo](https://klajdis32.github.io/NASA-Planet-X-SPHEREx-Challenge/)
-- [View the source code](https://github.com/Klajdis32/NASA-Planet-X-SPHEREx-Challenge)
+- [View the source code](https://github.com/ktsami/NASA-Planet-X-SPHEREx-Challenge)
 
 This is an independent hackathon project and not an official NASA or IRSA application.

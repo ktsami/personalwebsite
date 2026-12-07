@@ -23,36 +23,22 @@ const Contact = () => {
           Have a question, a project idea, or just want to say hello? Email is
           the best way to reach me.
         </p>
-        <a className="primaryContact" href="mailto:ktsami@auth.gr">
+        <a className="primaryContact" href="mailto:ktsamia@auth.gr">
           Send me an email <span aria-hidden="true">↗</span>
         </a>
       </section>
 
       <section className="contactMethods" aria-label="Contact methods">
-        <a className="contactCard" href="mailto:ktsami@auth.gr">
+        <a className="contactCard" href="mailto:ktsamia@auth.gr">
           <span className="contactIcon" aria-hidden="true">@</span>
           <span className="contactCardText">
             <span className="contactLabel">Email</span>
-            <strong>ktsami@auth.gr</strong>
+            <strong>ktsamia@auth.gr</strong>
             <span>Best for direct messages and collaboration.</span>
           </span>
           <span className="contactArrow" aria-hidden="true">↗</span>
         </a>
 
-        <a
-          className="contactCard"
-          href="https://github.com/Klajdis32"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span className="contactIcon githubContactIcon" aria-hidden="true">GH</span>
-          <span className="contactCardText">
-            <span className="contactLabel">GitHub</span>
-            <strong>Klajdis32</strong>
-            <span>Explore my repositories and latest code.</span>
-          </span>
-          <span className="contactArrow" aria-hidden="true">↗</span>
-        </a>
       </section>
 
       <section className="pgpSection">

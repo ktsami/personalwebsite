@@ -119,7 +119,7 @@ const Header = () => {
               </span>
             </button>
             <a
-              href="https://github.com/Klajdis32"
+              href="https://github.com/ktsami"
               target="_blank"
               rel="noopener noreferrer"
               className="tolinkdeks"

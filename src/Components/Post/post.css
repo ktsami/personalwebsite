@@ -2,7 +2,7 @@
   color: var(--text);
   width: min(1100px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 34px 0 80px;
+  padding: 34px 0 18px;
   overflow-x: hidden;
 }
 
@@ -403,7 +403,7 @@
 @media (max-width: 640px) {
   .Post {
     width: min(100% - 24px, 1100px);
-    padding: 22px 0 56px;
+    padding: 22px 0 14px;
   }
 
   .postHero {

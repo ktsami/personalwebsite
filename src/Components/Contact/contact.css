@@ -2,7 +2,7 @@
   color: var(--text);
   width: min(1100px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 54px 0 80px;
+  padding: 54px 0 18px;
 }
 
 .contactIntro {
@@ -77,9 +77,6 @@
 }
 
 .contactMethods {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
   margin: 24px 0;
 }
 
@@ -118,11 +115,6 @@
   font-family: Arial, sans-serif;
   font-size: 23px;
   font-weight: 800;
-}
-
-.githubContactIcon {
-  font-size: 14px;
-  letter-spacing: -0.04em;
 }
 
 .contactCardText {
@@ -242,16 +234,12 @@
 @media (max-width: 760px) {
   .Contact {
     width: min(100% - 24px, 1100px);
-    padding: 28px 0 56px;
+    padding: 28px 0 14px;
   }
 
   .contactIntro {
     padding: 30px 22px;
     border-radius: 17px;
-  }
-
-  .contactMethods {
-    grid-template-columns: 1fr;
   }
 
   .contactCard {
